@@ -988,6 +988,12 @@
           "description": "Frameworks for ensuring responsible AI use and regulatory compliance",
           "companies": [
             {
+              "name": "NeuralTrust",
+              "description": "",
+              "logo": "./public/images/neuraltrust.svg",
+              "link": "https://neuraltrust.ai/"
+            },
+            {
               "name": "Alinia",
               "description": "",
               "logo": "./public/images/alinia.svg",
