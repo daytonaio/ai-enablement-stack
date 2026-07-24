@@ -23,7 +23,7 @@
     "helmet": "^8.0.0",
     "morgan": "^1.10.0",
     "playwright": "^1.49.1",
-    "sharp": "^0.33.5",
+    "sharp": "^0.35.0",
     "ws": "^8.16.0"
   },
   "repository": "https://github.com/nkkko/ai-enablement-stack.git",
