@@ -888,6 +888,21 @@ Martian provides an intelligent LLM routing system that dynamically selects the 
 - [X/Twitter](https://twitter.com/withmartian)
 </details>
 
+#### [Speakeasy](https://www.speakeasy.com/)
+<details>
+
+<img src="./public/images/speakeasy.svg" width="200" alt="Speakeasy">
+
+##### Category
+OBSERVABILITY AND GOVERNANCE LAYER - Security & Access Control
+
+##### Description
+Speakeasy provides an enterprise AI control plane for governing access, policy, and auditability across agents, MCP servers, and Skills.
+
+##### Links
+- [Website](https://www.speakeasy.com/)
+</details>
+
 ## ENGINEERING LAYER
 
 ### Training & Fine-Tuning
