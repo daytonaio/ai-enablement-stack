@@ -1039,6 +1039,12 @@
               "link": "https://withmartian.com/",
               "github": "https://github.com/withmartian",
               "x": "@withmartian"
+            },
+            {
+              "name": "Speakeasy",
+              "description": "Speakeasy provides an enterprise AI control plane for governing access, policy, and auditability across agents, MCP servers, and Skills.",
+              "logo": "./public/images/speakeasy.svg",
+              "link": "https://www.speakeasy.com/"
             }
           ]
         }
